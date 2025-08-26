@@ -9,7 +9,7 @@ java {
     }
 }
 
-group = "kotlin.pratices"
+group = "kotlin.practices"
 version = "1.0-SNAPSHOT"
 
 repositories {

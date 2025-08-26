@@ -1,4 +1,4 @@
-# kotlin-pratices
+# kotlin-practices
 
 A collection of Kotlin practice exercises and utilities, demonstrating core language features, coroutines, data modeling, and utility functions.
 
@@ -12,8 +12,8 @@ A collection of Kotlin practice exercises and utilities, demonstrating core lang
 
 1. Clone the repository:
    ```sh
-   git clone <repo-url>
-   cd kotlin-pratices
+   git clone https://github.com/matheus-alpe/kotlin-practices.git
+   cd kotlin-practices
    ```
 2. Build the project:
    ```sh

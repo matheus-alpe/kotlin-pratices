@@ -1,2 +1,2 @@
-rootProject.name = "kotlin-pratices"
+rootProject.name = "kotlin-practices"
 
