@@ -2,11 +2,11 @@ import coroutines.Coroutines
 import model.Model
 import utils.use
 
-fun main(args: Array<String>) {
+fun main() {
     use {
         Model.example()
         Coroutines.example()
     }
 
-    println("done")
+    println("=== end ===")
 }

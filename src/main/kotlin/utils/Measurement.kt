@@ -6,5 +6,5 @@ inline fun use(cb: () -> Unit) {
     val timeElapsed = measureTime {
         cb()
     }
-    println("time elapsed: $timeElapsed")
+    println("# time elapsed: $timeElapsed")
 }
